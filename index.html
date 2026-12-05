@@ -132,6 +132,8 @@
       .hero h1 .hl { color: var(--gold-strong); }
       .hero p.lede { font-size: 1.13rem; color: var(--ink-soft); margin: 0 0 26px; max-width: 34rem; }
       .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+      .app-dl { margin-top: 22px; }
+      .app-dl .fine { font-size: .8rem; color: var(--ink-faint); margin: 9px 0 0; max-width: 32rem; }
       .hero-facts { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 34px; }
       .hero-facts div b { display: block; font-family: "JetBrains Mono", monospace; font-size: 1.15rem; }
       .hero-facts div span { font-size: .82rem; color: var(--ink-faint); }
@@ -362,6 +364,10 @@
             <div class="hero-cta">
               <a class="btn btn-gold" href="#how" data-i18n="heroCta1">See how it works</a>
               <a class="btn btn-ghost" href="#journal" data-i18n="heroCta2">Check our open journal</a>
+            </div>
+            <div class="app-dl">
+              <a class="btn btn-gold" href="affgold.apk" download>⬇ <span data-i18n="appBtn">Download Aplikasi Android (APK)</span></a>
+              <p class="fine" data-i18n="appNote">Direct APK install: your browser may ask permission to install apps from this source — that is normal for apps outside the Play Store. On iPhone? Just keep using this website or Telegram.</p>
             </div>
             <div class="hero-facts">
               <div><b>XAUUSD</b><span data-i18n="fact1">one instrument, full focus</span></div>
@@ -698,6 +704,7 @@
               <li data-i18n="wB3">A launch announcement the moment sign-ups open — no spam, no countdown-pressure tactics.</li>
             </ul>
             <a class="btn btn-gold" href="https://telegram.org/" target="_blank" rel="noopener" data-i18n="wCta">Join the waitlist on Telegram</a>
+            <a class="btn btn-ghost" href="affgold.apk" download>⬇ <span data-i18n="appBtn">Download Aplikasi Android (APK)</span></a>
             <p class="journal-note" data-i18n="wNote">The button opens Telegram. Our public channel opens in Phase 2 of the roadmap; until then the waitlist is a queue, not a checkout — nothing is charged and no subscription starts today.</p>
           </div>
         </div>
@@ -782,6 +789,7 @@
           heroH1: "Gold XAUUSD signals on <span class=\"hl\">every timeframe</span>, straight to your Telegram.",
           heroLede: "Our bot watches gold throughout the market session. Every setup that passes our risk rules is sent as a complete signal — entry, stop loss, and take profit — with no profit promises and no doctored numbers.",
           heroCta1: "See how it works", heroCta2: "Check our open journal",
+          appBtn: "Download the Android App (APK)", appNote: "Direct APK install: your browser may ask permission to install apps from this source — that is normal for apps outside the Play Store. On iPhone? Just keep using this website or Telegram.",
           fact1: "one instrument, full focus", fact2b: "All TF", fact2: "M1 up to monthly (MN)", fact3: "risk cap per trade", fact4: "of results shown — losses included",
           phoneName: "AffGold — Signals", phoneStatus: "bot · online",
           sigEntry: "Entry", sigSL: "Stop Loss", sigSLv: "3,645.20 (−$4.00)", sigTP: "Take Profit", sigTPv: "3,659.20 (+$10.00)", sigLot: "Suggested lot", sigLotv: "0.02 · risk ±$8",
@@ -876,6 +884,7 @@
           heroH1: "Sinyal emas XAUUSD di <span class=\"hl\">semua timeframe</span>, langsung ke Telegram kamu.",
           heroLede: "Bot kami memantau pergerakan emas sepanjang sesi market. Setiap setup yang lolos aturan risiko dikirim sebagai sinyal lengkap — entry, stop loss, dan take profit — tanpa janji profit, tanpa angka rekayasa.",
           heroCta1: "Lihat cara kerjanya", heroCta2: "Cek jurnal terbuka kami",
+          appBtn: "Download Aplikasi Android (APK)", appNote: "Instal APK langsung: browser kamu mungkin meminta izin memasang aplikasi dari sumber ini — itu normal untuk aplikasi di luar Play Store. Pakai iPhone? Tetap gunakan website ini atau Telegram saja.",
           fact1: "satu instrumen, fokus penuh", fact2b: "Semua TF", fact2: "M1 sampai bulanan (MN)", fact3: "batas risiko per trade", fact4: "hasil ditampilkan, rugi pun iya",
           phoneName: "AffGold — Sinyal", phoneStatus: "bot · online",
           sigEntry: "Entry", sigSL: "Stop Loss", sigSLv: "3.645,20 (−$4,00)", sigTP: "Take Profit", sigTPv: "3.659,20 (+$10,00)", sigLot: "Saran lot", sigLotv: "0,02 · risiko ±$8",
